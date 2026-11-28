@@ -1,0 +1,17 @@
+# Dependências e artefatos locais
+node_modules/
+coverage/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+.DS_Store
+Thumbs.db

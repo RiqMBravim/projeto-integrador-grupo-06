@@ -1,4 +1,14 @@
-# Projeto Integrador — Grupo 06
+# Projeto Integrador — Grupo 06 | Portal Acadêmico Integrado
+
+## Nova etapa: v2.0 — MVP (em desenvolvimento)
+
+Evolução da prova de conceito de um sistema acadêmico para um produto mínimo viável, no curso de Análise e Desenvolvimento de Sistemas do Centro Universitário Senac.
+
+A abertura desta etapa preserva a PoC e sua execução. O MVP ainda não foi implementado. A referência histórica é a branch `archive/v1.0-poc`, no commit `9cd906e34373f686ca1a6247118c3f76ca296957`. A branch `develop` recebe a evolução; `main` permanece estável até a validação final.
+
+A base técnica proposta está em [docs/BASE_TECNICA.md](docs/BASE_TECNICA.md). As pastas backend, database e tests ainda não contêm implementação. Os dados da PoC são exclusivamente demonstrativos e não devem ser usados como credenciais de produção. Não publicar dados pessoais reais, senhas reais ou segredos.
+
+## Documentação da PoC (v1.0)
 
 Projeto desenvolvido para o curso de Análise e Desenvolvimento de Sistemas do Centro Universitário Senac.
 
@@ -9,7 +19,7 @@ Projeto desenvolvido para o curso de Análise e Desenvolvimento de Sistemas do C
 - Davi Freitas de Moura Bina
 - Sabrina Aparecida Alves
 
-## Sobre o projeto
+## Sobre a PoC
 
 O projeto consiste em uma Prova de Conceito de um sistema acadêmico voltado para a jornada do aluno.
 
