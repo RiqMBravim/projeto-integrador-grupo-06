@@ -1,16 +1,6 @@
-# Projeto Integrador — Grupo 06 | Portal Acadêmico Integrado
+# Projeto Integrador — Grupo 06
 
-## Nova etapa: v2.0 — MVP (em desenvolvimento)
-
-Evolução da prova de conceito de um sistema acadêmico para um produto mínimo viável, no curso de Análise e Desenvolvimento de Sistemas do Centro Universitário Senac.
-
-A abertura desta etapa preserva a PoC e sua execução. O MVP ainda não foi implementado. A referência histórica é a branch `archive/v1.0-poc`, no commit `9cd906e34373f686ca1a6247118c3f76ca296957`. A branch `develop` recebe a evolução; `main` permanece estável até a validação final.
-
-A base técnica proposta está em [docs/BASE_TECNICA.md](docs/BASE_TECNICA.md). As pastas backend, database e tests ainda não contêm implementação. Os dados da PoC são exclusivamente demonstrativos e não devem ser usados como credenciais de produção. Não publicar dados pessoais reais, senhas reais ou segredos.
-
-## Documentação da PoC (v1.0)
-
-Projeto desenvolvido para o curso de Análise e Desenvolvimento de Sistemas do Centro Universitário Senac.
+Projeto do curso de Análise e Desenvolvimento de Sistemas do Centro Universitário Senac.
 
 ## Integrantes
 
@@ -19,173 +9,49 @@ Projeto desenvolvido para o curso de Análise e Desenvolvimento de Sistemas do C
 - Davi Freitas de Moura Bina
 - Sabrina Aparecida Alves
 
-## Sobre a PoC
+## Sobre o projeto
 
-O projeto consiste em uma Prova de Conceito de um sistema acadêmico voltado para a jornada do aluno.
+Na primeira etapa foi desenvolvida uma prova de conceito de um portal acadêmico. O aluno consegue consultar notas, faltas, horários, histórico escolar e avisos.
 
-A proposta é permitir que o aluno consulte em um único lugar algumas informações importantes da vida acadêmica.
+Nesta nova etapa, a proposta é continuar o mesmo projeto e desenvolver o MVP. A ideia é substituir o uso do arquivo JSON por um banco de dados, criar um backend e melhorar o login e as permissões de acesso. Também estão previstas telas para professores e secretaria.
 
-## Funcionalidades
+As novas funcionalidades ainda não foram implementadas.
 
-Atualmente o sistema possui:
+## Tecnologias
 
-- login por e-mail ou CPF;
-- validação de senha;
-- dashboard do aluno;
-- consulta de notas;
-- histórico escolar;
-- consulta de faltas;
-- cálculo de presença;
-- consulta de horários;
-- avisos acadêmicos;
-- tema claro e escuro;
-- logout.
+- HTML, CSS e JavaScript (já utilizados na primeira etapa)
+- Node.js e Express (proposta para o backend)
+- SQLite (proposta para o banco de dados)
 
-## Tecnologias utilizadas
-
-- HTML
-- CSS
-- JavaScript
-- JSON
-- LocalStorage
-- Git e GitHub
-
-Nesta versão da PoC, o arquivo `dados.json` é utilizado como uma base de dados simulada.
-
-## Estrutura do projeto
+## Organização dos arquivos
 
 ```text
-CSS/
-HTML/
-JS/
-dados.json
-README.md
+HTML/       Telas do sistema
+CSS/        Estilos das telas
+JS/         Scripts do frontend
+backend/    Backend a desenvolver
+database/   Banco de dados a desenvolver
+tests/      Testes
+docs/       Notas técnicas
+dados.json  Dados de teste da versão anterior
 ```
 
-A tela inicial do sistema está em:
+## Como executar a versão atual
 
-```text
-HTML/index.html
-```
+Abra a pasta do projeto no VS Code e use a extensão Live Server no arquivo `HTML/index.html`.
 
-O painel do aluno está em:
-
-```text
-HTML/dashboard.html
-```
-
-## Como executar o projeto
-
-O projeto precisa ser executado através de um servidor local, porque o JavaScript utiliza `fetch()` para carregar os dados do arquivo `dados.json`.
-
-Por isso, não recomendamos abrir o `index.html` diretamente pelo explorador de arquivos.
-
-### Opção 1 — VS Code com Live Server
-
-1. Abra a pasta do projeto no VS Code.
-2. Instale a extensão **Live Server**, caso ainda não tenha.
-3. Abra o arquivo:
-
-```text
-HTML/index.html
-```
-
-4. Clique com o botão direito e escolha:
-
-```text
-Open with Live Server
-```
-
-O navegador deverá abrir em um endereço parecido com:
-
-```text
-http://127.0.0.1:5500/HTML/index.html
-```
-
-### Opção 2 — Servidor com Python
-
-Também é possível executar o projeto pelo terminal.
-
-Abra o terminal na pasta raiz do projeto e execute:
-
-```bash
-py -m http.server 5500
-```
-
-Caso esse comando não funcione, tente:
+Outra opção, se tiver Python instalado, é executar na raiz do projeto:
 
 ```bash
 python -m http.server 5500
 ```
 
-Depois acesse no navegador:
+Depois acesse http://localhost:5500/HTML/index.html.
 
-```text
-http://localhost:5500/HTML/index.html
-```
+Os usuários de teste e as instruções da primeira etapa estão no [README da PoC](https://github.com/RiqMBravim/projeto-integrador-grupo-06/blob/archive/v1.0-poc/README.md). A autenticação atual é simulada e serve apenas para demonstração. Não utilize dados ou senhas reais.
 
-Para encerrar o servidor:
+## Nova etapa
 
-```text
-Ctrl + C
-```
+A versão anterior foi guardada na branch `archive/v1.0-poc`. O desenvolvimento do MVP será integrado na branch `develop`.
 
-## Scripts
-
-Os arquivos JavaScript não precisam ser executados manualmente.
-
-Ao abrir a aplicação pelo servidor local, os scripts são carregados automaticamente pelas páginas HTML.
-
-Não é necessário utilizar comandos como:
-
-```bash
-node JS/script.js
-```
-
-## Usuários de teste
-
-### Carlos
-
-```text
-E-mail: carlos.amador@gestaoacademica.com.br
-CPF: 123.456.789-00
-Senha: 123456
-```
-
-### Ana
-
-```text
-E-mail: ana.maria@gestaoacademica.com.br
-CPF: 987.654.321-11
-Senha: 654321
-```
-
-### Mariana
-
-Usuária criada para testar diferentes situações de notas e faltas.
-
-```text
-E-mail: teste.cenarios@gestaoacademica.com.br
-CPF: 529.982.247-25
-Senha: 123456
-```
-
-## Teste básico da aplicação
-
-Para testar o sistema:
-
-1. inicie o servidor local;
-2. acesse a tela de login;
-3. entre com um dos usuários de teste;
-4. confira os dados do aluno;
-5. teste notas, histórico, faltas, horários e avisos;
-6. teste o tema claro e escuro;
-7. faça logout.
-
-## Observação
-
-A autenticação desta versão é apenas uma simulação para a Prova de Conceito.
-
-As informações dos alunos e as senhas estão armazenadas em `dados.json`, portanto essa implementação não deve ser utilizada em produção.
-
-Em uma versão futura, a ideia é utilizar backend e banco de dados para realizar a autenticação e armazenar os dados de forma adequada.
+As ideias iniciais para a implementação estão em [docs/BASE_TECNICA.md](docs/BASE_TECNICA.md).
