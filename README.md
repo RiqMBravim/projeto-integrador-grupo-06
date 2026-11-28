@@ -11,7 +11,7 @@ Projeto desenvolvido para o curso de Análise e Desenvolvimento de Sistemas do C
 
 ## Sobre o projeto
 
-O projeto consiste em uma Prova de Conceito de um sistema acadêmico voltado para a jornada do aluno.
+Na primeira etapa, foi desenvolvida uma Prova de Conceito de um sistema acadêmico voltado para a jornada do aluno.
 
 A proposta é permitir que o aluno consulte em um único lugar algumas informações importantes da vida acadêmica.
 
@@ -178,4 +178,8 @@ A autenticação desta versão é apenas uma simulação para a Prova de Conceit
 
 As informações dos alunos e as senhas estão armazenadas em `dados.json`, portanto essa implementação não deve ser utilizada em produção.
 
-Em uma versão futura, a ideia é utilizar backend e banco de dados para realizar a autenticação e armazenar os dados de forma adequada.
+## Próxima etapa — MVP
+
+A proposta é continuar o projeto do semestre anterior, utilizando um backend e um banco de dados no lugar do arquivo JSON. Também serão estudadas melhorias no login, nas consultas acadêmicas e a inclusão de telas para professores e secretaria.
+
+As pastas `backend`, `database` e `tests` foram reservadas para essa etapa. As tecnologias e funcionalidades serão definidas pelo grupo antes da implementação. O código atual continua sendo a prova de conceito.
